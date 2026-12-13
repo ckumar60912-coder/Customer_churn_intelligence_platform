@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.env
+*.pyc
+prediction_history.db
+models/*.joblib
+models/*.pkl
+data/*.csv
